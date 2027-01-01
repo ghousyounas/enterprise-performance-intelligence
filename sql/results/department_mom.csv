@@ -1,0 +1,19 @@
+month,department,efficiency_pct,mom_change_pp
+2026-06,Customer Operations,81.8,
+2026-07,Customer Operations,82.46,0.66
+2026-08,Customer Operations,83.18,0.72
+2026-09,Customer Operations,83.87,0.7
+2026-10,Customer Operations,84.65,0.78
+2026-11,Customer Operations,85.27,0.62
+2026-06,Distribution,82.45,
+2026-07,Distribution,83.06,0.6
+2026-08,Distribution,83.84,0.78
+2026-09,Distribution,84.63,0.79
+2026-10,Distribution,85.25,0.62
+2026-11,Distribution,85.9,0.65
+2026-06,Fulfillment,81.32,
+2026-07,Fulfillment,81.98,0.66
+2026-08,Fulfillment,82.56,0.59
+2026-09,Fulfillment,83.21,0.64
+2026-10,Fulfillment,83.92,0.72
+2026-11,Fulfillment,84.58,0.66

@@ -1,0 +1,13 @@
+region,driver,hours,driver_rank
+Central,Training,2097,1
+Central,Idle,2046,2
+Central,Downtime,1510,3
+North,Idle,1884,1
+North,Training,1833,2
+North,Downtime,1301,3
+South,Idle,4074,1
+South,Training,2270,2
+South,Downtime,2167,3
+West,Idle,2548,1
+West,Training,2485,2
+West,Downtime,1807,3

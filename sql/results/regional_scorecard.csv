@@ -1,0 +1,5 @@
+region,paid_hours,efficiency_pct,hours_to_target,idle_hours,training_hours,downtime_hours
+South,46397,81.66,2943.4,4074,2270,2167
+West,50292,86.4,805.0,2548,2485,1807
+Central,41823,86.48,634.2,2046,2097,1510
+North,37514,86.62,516.3,1884,1833,1301
